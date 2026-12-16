@@ -2,5 +2,5 @@
 
 - **Education:** Data Science + Biochemistry at Northeastern University (graduating May 2028)
 - **Currently:** South Korea's mandatory military service until July 2027 (2025 - 2027)
-- **Previously:** data science at Charles River Laboratories and TG Therapeutics (Co-op)
+- **Previously:** Data science at Charles River Laboratories and TG Therapeutics (Co-op)
 - **Placed:** 4th of 947 teams in [K League Pass Prediction](https://github.com/knowin-kyeong/2025KLeaguePassPrediction) (DACON)
